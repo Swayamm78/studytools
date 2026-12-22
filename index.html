@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="StudyTools AI — your personal workspace for notes, flashcards, quizzes and exam planning.">
+  <title>StudyTools AI — Learn smarter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="StudyTools AI home">
+        <span class="brand-mark">S</span><span class="brand-name">studytools<span class="brand-ai">.ai</span></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-group" aria-label="Main navigation">
+        <button class="nav-link active" data-view="dashboard"><span class="nav-icon">⌂</span>Dashboard</button>
+        <button class="nav-link" data-view="notes"><span class="nav-icon">▤</span>AI Notes<span class="nav-pill">NEW</span></button>
+        <button class="nav-link" data-view="flashcards"><span class="nav-icon">▣</span>Flashcards</button>
+        <button class="nav-link" data-view="quiz"><span class="nav-icon">☑</span>Quiz Generator</button>
+        <button class="nav-link" data-view="planner"><span class="nav-icon">▦</span>Study Planner</button>
+        <button class="nav-link" data-view="library"><span class="nav-icon">▧</span>My Library</button>
+      </nav>
+      <div class="sidebar-divider"></div>
+      <div class="workspace-label">MORE TOOLS</div>
+      <div class="nav-group">
+        <button class="nav-link" data-view="explore"><span class="nav-icon">✳</span>Explore tools</button>
+        <button class="nav-link" data-view="assistant"><span class="nav-icon">✧</span>Study assistant</button>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <div class="upgrade-spark">✦</div>
+          <strong>Your study space, upgraded</strong>
+          <p>AI integrations and cloud sync can be connected as the next step.</p>
+          <button class="upgrade-button" data-view="explore">Explore features <span>↗</span></button>
+        </div>
+        <div class="profile-row"><div class="avatar">S</div><div class="profile-copy"><strong>Student workspace</strong><span>Free plan · Local demo</span></div><span class="more">···</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><span class="crumb-slash">/</span><strong id="pageCrumb">Dashboard</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search tools..." aria-label="Search tools"><kbd>⌘ K</kbd></label>
+          <button class="icon-button" id="themeToggle" aria-label="Toggle theme">◐</button>
+          <div class="top-avatar">S</div>
+        </div>
+      </header>
+
+      <section class="page active" id="view-dashboard">
+        <div class="welcome-row"><div><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR PERSONAL STUDY SPACE</div><h1>What are we studying <span>today?</span></h1><p class="subheading">Pick up where you left off or start something new.</p></div><div class="date-chip" id="todayDate">Today</div></div>
+        <section class="hero-panel">
+          <div class="hero-copy"><div class="hero-label"><span>✦</span> YOUR NEXT STUDY SESSION</div><h2>Make your next<br>study hour count.</h2><p>Turn your learning material into clear notes, flashcards and practice questions.</p><button class="primary-button" data-view="notes">Create study notes <span>→</span></button></div>
+          <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="floating-card card-note"><span class="mini-icon purple">▤</span><div><b>Smart notes</b><small>Organised & clear</small></div><span class="check-mark">✓</span></div><div class="floating-card card-flash"><span class="mini-icon peach">▣</span><div><b>Flashcards</b><small>Ready to review</small></div></div><div class="hero-book"><div class="book-spine"></div><div class="book-lines"><i></i><i></i><i></i><i></i></div><div class="book-star">✦</div></div><div class="hero-spark spark-a">✦</div><div class="hero-spark spark-b">✧</div></div>
+        </section>
+
+        <div class="section-heading"><div><h2>Quick start</h2><p>Jump into a tool and get moving.</p></div><button class="text-button" data-view="explore">View all tools <span>→</span></button></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-view="notes"><span class="tool-icon icon-lilac">▤</span><span class="tool-title">Create notes</span><span class="tool-desc">Turn your material into structured revision notes.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-view="flashcards"><span class="tool-icon icon-peach">▣</span><span class="tool-title">Make flashcards</span><span class="tool-desc">Build a deck and test what you remember.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-view="quiz"><span class="tool-icon icon-mint">☑</span><span class="tool-title">Practice quiz</span><span class="tool-desc">Create a quick self-test from your study notes.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-view="planner"><span class="tool-icon icon-blue">▦</span><span class="tool-title">Plan your study</span><span class="tool-desc">Break a subject into manageable study sessions.</span><span class="tool-arrow">↗</span></button>
+        </div>
+
+        <div class="bottom-grid">
+          <section class="content-card recent-card"><div class="card-heading"><div><h3>Recently created</h3><p>Your latest study material.</p></div><button class="quiet-button" data-view="library">View library →</button></div><div id="recentItems" class="recent-list"><div class="empty-state compact"><span>▧</span><strong>Your library is ready</strong><p>Create notes or flashcards and they’ll appear here.</p></div></div></section>
+          <section class="content-card progress-card"><div class="card-heading"><div><h3>Your study rhythm</h3><p>A little progress adds up.</p></div><span class="progress-icon">✦</span></div><div class="progress-number"><strong id="taskProgress">0</strong><span> / <span id="taskTotal">0</span> tasks completed</span></div><div class="progress-track"><span id="progressBar"></span></div><div class="progress-foot"><span>Tasks completed</span><strong id="progressPercent">0%</strong></div><button class="outline-button full-button" data-view="planner">Open study planner <span>→</span></button></section>
+        </div>
+        <div class="demo-note"><span>ⓘ</span><span><strong>Preview mode:</strong> Your notes, flashcards and planner are saved in this browser. Connect an AI provider and database to enable cloud-powered generation and sync.</span></div>
+      </section>
+
+      <section class="page" id="view-notes">
+        <div class="page-intro"><div class="eyebrow">STUDY MATERIAL</div><h1>AI Notes <span class="beta-tag">WORKSPACE</span></h1><p>Transform raw study text into a clean, structured revision sheet.</p></div>
+        <div class="workspace-grid"><section class="content-card editor-card"><div class="card-heading"><div><h3>Source material</h3><p>Paste your notes, textbook extract or lecture text.</p></div><span class="step-number">01</span></div><label class="field-label" for="noteTitle">Title</label><input class="text-input" id="noteTitle" placeholder="e.g. Introduction to Computer Networks"><label class="field-label" for="noteSource">Your study material</label><textarea class="large-textarea" id="noteSource" placeholder="Paste your study material here...&#10;&#10;Tip: Add headings and paragraphs for a more organised result."></textarea><div class="input-meta"><span id="wordCount">0 words</span><span>Text input · Local processing</span></div><div class="field-row"><div class="field-grow"><label class="field-label" for="noteStyle">Note style</label><select class="text-input" id="noteStyle"><option value="revision">Quick revision</option><option value="detailed">Detailed outline</option><option value="exam">Exam preparation</option></select></div><button class="primary-button align-end" id="generateNotes">Structure my notes <span>→</span></button></div><p class="helper-text">This preview structures the text in your browser. Live AI summarisation requires an API connection.</p></section><section class="content-card output-card"><div class="card-heading"><div><h3>Your notes</h3><p>Your structured study sheet will appear here.</p></div><span class="output-status" id="noteStatus">WAITING</span></div><div id="notesOutput" class="output-area"><div class="empty-state"><span class="empty-illustration">✧</span><strong>Your notes will appear here</strong><p>Paste your material and choose “Structure my notes” to get started.</p></div></div><div class="output-actions" id="noteActions" hidden><button class="outline-button" id="copyNotes">Copy notes</button><button class="primary-button" id="saveNotes">Save to library <span>↓</span></button></div></section></div>
+      </section>
+
+      <section class="page" id="view-flashcards">
+        <div class="page-intro"><div class="eyebrow">ACTIVE RECALL</div><h1>Flashcards</h1><p>Create a study deck and review it one card at a time.</p></div>
+        <div class="workspace-grid"><section class="content-card editor-card"><div class="card-heading"><div><h3>Build a deck</h3><p>Enter one question and answer per line, separated by |.</p></div><span class="step-number">01</span></div><label class="field-label" for="deckTitle">Deck name</label><input class="text-input" id="deckTitle" placeholder="e.g. Operating Systems — Unit 1"><label class="field-label" for="deckSource">Question | Answer</label><textarea class="large-textarea medium" id="deckSource" placeholder="What is an operating system? | System software that manages computer hardware and software resources.&#10;What is a process? | A program currently in execution."></textarea><button class="primary-button" id="buildDeck">Create flashcards <span>→</span></button><p class="helper-text">Each non-empty line should contain a question, a | separator, and an answer.</p></section><section class="content-card output-card"><div class="card-heading"><div><h3>Review your deck</h3><p id="deckCount">No cards yet</p></div><span class="output-status">REVIEW</span></div><div id="flashcardStage" class="flashcard-stage"><div class="empty-state"><span class="empty-illustration">▣</span><strong>Ready when you are</strong><p>Create a deck to start reviewing.</p></div></div><div class="flashcard-controls" id="flashControls" hidden><button class="round-control" id="prevCard" aria-label="Previous card">←</button><span id="cardPosition">1 / 1</span><button class="outline-button" id="flipCard">Flip card</button><button class="round-control" id="nextCard" aria-label="Next card">→</button></div><div class="output-actions" id="deckActions" hidden><button class="outline-button" id="saveDeck">Save deck</button></div></section></div>
+      </section>
+
+      <section class="page" id="view-quiz">
+        <div class="page-intro"><div class="eyebrow">CHECK YOUR UNDERSTANDING</div><h1>Quiz Generator</h1><p>Turn your own question bank into a simple practice session.</p></div>
+        <div class="workspace-grid"><section class="content-card editor-card"><div class="card-heading"><div><h3>Question bank</h3><p>Add multiple-choice questions in the format below.</p></div><span class="step-number">01</span></div><label class="field-label" for="quizTitle">Quiz name</label><input class="text-input" id="quizTitle" placeholder="e.g. DBMS Chapter 2"><label class="field-label" for="quizSource">Questions and options</label><textarea class="large-textarea medium" id="quizSource" placeholder="Which language is used to query relational databases?&#10;A. HTML&#10;B. SQL&#10;C. CSS&#10;D. XML&#10;Answer: B&#10;&#10;Separate questions with a blank line. Include an Answer: line."></textarea><button class="primary-button" id="startQuiz">Start practice quiz <span>→</span></button><p class="helper-text">This practice tool checks the answer key you provide. It does not predict actual exam questions.</p></section><section class="content-card output-card"><div class="card-heading"><div><h3>Practice session</h3><p id="quizProgress">Waiting for a question bank</p></div><span class="output-status">PRACTICE</span></div><div id="quizStage" class="quiz-stage"><div class="empty-state"><span class="empty-illustration">☑</span><strong>Your quiz starts here</strong><p>Add questions and answer keys to begin.</p></div></div><div id="quizControls" class="quiz-controls" hidden><button class="outline-button" id="checkAnswer">Check answer</button><button class="primary-button" id="nextQuestion" disabled>Next question →</button></div></section></div>
+      </section>
+
+      <section class="page" id="view-planner">
+        <div class="page-intro"><div class="eyebrow">BUILD A CONSISTENT ROUTINE</div><h1>Study Planner</h1><p>Turn your goals into study sessions you can actually complete.</p></div>
+        <div class="planner-layout"><section class="content-card planner-form"><div class="card-heading"><div><h3>Add a study task</h3><p>Keep the next step small and specific.</p></div><span class="step-number">＋</span></div><form id="taskForm"><label class="field-label" for="taskSubject">Subject</label><input class="text-input" id="taskSubject" required placeholder="e.g. Computer Networks"><label class="field-label" for="taskTopic">Topic or task</label><input class="text-input" id="taskTopic" required placeholder="e.g. TCP congestion control"><div class="field-row"><div class="field-grow"><label class="field-label" for="taskDate">Study date</label><input class="text-input" id="taskDate" type="date" required></div><div class="field-grow"><label class="field-label" for="taskDuration">Duration</label><select class="text-input" id="taskDuration"><option value="25">25 minutes</option><option value="45" selected>45 minutes</option><option value="60">1 hour</option><option value="90">1.5 hours</option><option value="120">2 hours</option></select></div></div><button class="primary-button full-button" type="submit">Add to my plan <span>＋</span></button></form></section><section class="content-card task-card"><div class="card-heading"><div><h3>Your study plan</h3><p>Check off each session as you complete it.</p></div><span class="task-total" id="plannerTotal">0 tasks</span></div><div class="task-filters"><button class="filter-chip active" data-filter="all">All</button><button class="filter-chip" data-filter="open">To do</button><button class="filter-chip" data-filter="done">Completed</button></div><div id="taskList" class="task-list"><div class="empty-state compact"><span>▦</span><strong>Your plan starts here</strong><p>Add your first study task to build a routine.</p></div></div></section></div>
+      </section>
+
+      <section class="page" id="view-library"><div class="page-intro"><div class="eyebrow">YOUR PERSONAL COLLECTION</div><h1>My Library</h1><p>All the notes and flashcard decks you have saved in this browser.</p></div><section class="content-card library-card"><div class="card-heading"><div><h3>Saved study material</h3><p id="libraryCount">0 saved items</p></div><button class="quiet-button" id="clearLibrary">Clear library</button></div><div id="libraryItems" class="library-list"><div class="empty-state"><span class="empty-illustration">▧</span><strong>Your library is empty</strong><p>Save your notes and flashcards to find them here.</p></div></div></section></section>
+
+      <section class="page" id="view-explore"><div class="page-intro"><div class="eyebrow">FIND YOUR NEXT STUDY TOOL</div><h1>Explore tools</h1><p>A growing toolkit for every step of your learning journey.</p></div><div class="tool-grid explore-grid"><button class="tool-card" data-view="notes"><span class="tool-icon icon-lilac">▤</span><span class="tool-title">Study notes</span><span class="tool-desc">Structure pasted material into revision notes.</span><span class="tool-arrow">↗</span></button><button class="tool-card" data-view="flashcards"><span class="tool-icon icon-peach">▣</span><span class="tool-title">Flashcards</span><span class="tool-desc">Create question-and-answer review decks.</span><span class="tool-arrow">↗</span></button><button class="tool-card" data-view="quiz"><span class="tool-icon icon-mint">☑</span><span class="tool-title">Practice quizzes</span><span class="tool-desc">Test yourself with your own answer key.</span><span class="tool-arrow">↗</span></button><button class="tool-card" data-view="planner"><span class="tool-icon icon-blue">▦</span><span class="tool-title">Study planner</span><span class="tool-desc">Organise topics, dates and study sessions.</span><span class="tool-arrow">↗</span></button><article class="tool-card coming-card"><span class="tool-icon icon-blue">▧</span><span class="tool-title">PDF to notes</span><span class="tool-desc">Upload a PDF and extract study material.</span><span class="coming-tag">COMING NEXT</span></article><article class="tool-card coming-card"><span class="tool-icon icon-peach">◉</span><span class="tool-title">YouTube to notes</span><span class="tool-desc">Convert video transcripts into useful notes.</span><span class="coming-tag">COMING NEXT</span></article><article class="tool-card coming-card"><span class="tool-icon icon-mint">♫</span><span class="tool-title">Lecture transcription</span><span class="tool-desc">Turn audio recordings into lecture notes.</span><span class="coming-tag">COMING NEXT</span></article><article class="tool-card coming-card"><span class="tool-icon icon-lilac">✧</span><span class="tool-title">AI study assistant</span><span class="tool-desc">Ask questions and get contextual explanations.</span><span class="coming-tag">API REQUIRED</span></article></div></section>
+
+      <section class="page" id="view-assistant"><div class="page-intro"><div class="eyebrow">YOUR LEARNING COMPANION</div><h1>Study assistant</h1><p>A dedicated space for guided explanations and concept practice.</p></div><section class="content-card assistant-card"><div class="assistant-orb">✧</div><h2>Your study assistant is almost ready.</h2><p>Connect an AI provider such as Gemini or OpenAI to enable personalised explanations, document Q&amp;A and step-by-step help. The current static deployment does not send your study material to an AI service.</p><div class="integration-row"><span class="integration-dot"></span> AI provider not connected</div><button class="outline-button" data-view="explore">Explore available tools →</button></section></section>
+
+      <footer class="app-footer"><span>© 2026 StudyTools AI</span><span>Built for focused learning <b>✦</b></span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
